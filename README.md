@@ -12,7 +12,7 @@ This is an Arduino Library Compatible with Aqualabo Sensors created by FTTech.
 - [ArduinoModbus](https://www.arduino.cc/en/ArduinoModbus/ArduinoModbus)
 
 We also have light dependency on our library, to use without it, just remove the functions that use `FTClicks` on the examples.
-- [FTTech SAMD51 Clicks](https://github.com/FTTechBrasil/FTTech_SAMD51_Clicks)
+- [FTTech SAMD51 Clicks](https://github.com/TMXTechHQ/FTTech_SAMD51_Clicks)
 
 ## License
 Based in the work of [ElectronicCats](https://github.com/ElectronicCats/AqualaboSensorsLibrary) and [Libelium](https://www.libelium.com/api/waspmote/html/d3/d94/classaqualaboModbusSensorsClass.html).
